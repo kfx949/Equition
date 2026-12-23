@@ -82,3 +82,9 @@ Desktop/Mobile UI
 Equition is a public-good protocol built to keep human communication open, private, and free from corporate rent-seeking.
 • License: Released under Apache 2.0 / MIT (for reference code) and CC0 1.0 Public Domain (for the core protocol specification) to ensure no entity can ever patent or enclose the standard.
 • How to Contribute: Open an issue to propose transport bindings, audit cryptographic handshakes, or build reference clients on top of the specification.
+
+7. Defensive Publication & Verifiable Timestamps
+
+To ensure the Equition architecture and baseline specification remain permanently in the public domain as prior art, third-party snapshots are archived independently:
+• Repository & Architectural Overview (EQP/0.1): https://archive.ph/Nu06z (Archived December 22, 2026 — 22:50:58 UTC)
+• Experimental Specification (EQP/0.1-draft.8): https://archive.ph/PBrfa (Archived December 23, 2026 — 01:22:45 UTC)
