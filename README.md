@@ -85,6 +85,16 @@ Equition is a public-good protocol built to keep human communication open, priva
 
 7. Defensive Publication & Verifiable Timestamps
 
-To ensure the Equition architecture and baseline specification remain permanently in the public domain as prior art, third-party snapshots are archived independently:
-• Repository & Architectural Overview (EQP/0.1): https://archive.ph/Nu06z (Archived December 22, 2026 — 22:50:58 UTC)
-• Experimental Specification (EQP/0.1-draft.8): https://archive.ph/PBrfa (Archived December 23, 2026 — 01:22:45 UTC)
+To preserve the public technical record of Equition's architectural development, support potential prior-art claims, and reduce dependence on any single hosting provider, independent archival snapshots are maintained.
+
+- Repository & Architectural Overview (EQP/0.1): https://archive.ph/Nu06z
+  
+  - Archived December 22, 2026 — 22:50:58 UTC.
+
+- Experimental Specification (EQP/0.1-draft.8): https://archive.ph/PBrfa
+  
+  - Archived December 23, 2026 — 01:22:45 UTC.
+
+These records document the public disclosure of Equition's architecture and experimental protocol specification. They are intended to support independent research, open development, historical preservation, and defensive publication.
+
+Subsequent revisions will preserve the historical publication record.
